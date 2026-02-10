@@ -1,0 +1,10 @@
+OUT="$BASE_DIR/output/data/raw/$AWS_REGION"
+mkdir -p "$OUT"
+
+aws ec2 describe-vpcs > "$OUT/vpcs.json"
+aws ec2 describe-subnets > "$OUT/subnets.json"
+aws ec2 describe-route-tables > "$OUT/routes.json"
+aws ec2 describe-internet-gateways > "$OUT/igw.json"
+aws ec2 describe-nat-gateways > "$OUT/nat.json"
+aws ec2 describe-vpc-peering-connections > "$OUT/peering.json"
+aws ec2 describe-vpc-endpoints > "$OUT/endpoints.json"
